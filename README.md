@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0179-largest-number](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0179-largest-number) |
+| [0189-rotate-array](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0189-rotate-array) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0318-maximum-product-of-word-lengths) |
 | [0347-top-k-frequent-elements](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0347-top-k-frequent-elements) |
 | [0575-distribute-candies](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0575-distribute-candies) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0189-rotate-array) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0415-add-strings) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0189-rotate-array) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0647-palindromic-substrings](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0647-palindromic-substrings) |
 | [0917-reverse-only-letters](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0917-reverse-only-letters) |
