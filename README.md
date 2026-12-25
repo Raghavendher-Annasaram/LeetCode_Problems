@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0692-top-k-frequent-words](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0692-top-k-frequent-words) |
+| [0724-find-pivot-index](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0724-find-pivot-index) |
 | [0804-unique-morse-code-words](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0819-most-common-word) |
 | [1122-relative-sort-array](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/1122-relative-sort-array) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/0724-find-pivot-index) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [2574-left-and-right-sum-differences](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/2574-left-and-right-sum-differences) |
 | [2848-points-that-intersect-with-cars](https://github.com/Raghavendher-Annasaram/LeetCode_Problems/tree/master/2848-points-that-intersect-with-cars) |
